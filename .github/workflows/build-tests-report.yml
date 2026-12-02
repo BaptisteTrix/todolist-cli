@@ -39,7 +39,7 @@ jobs:
     - name: Build with Maven
       run: mvn -B package --file pom.xml
     - name: jacoco-reporter
-      uses: PavenMudigonda/jacoco-reporter@v5.2.1
+      uses: PavanMudigonda/jacoco-reporter@v5.2.1
       with:
         coverage_results_path: target/site/jacoco/jacoco.xml
         github_token: ${{ secrets.GITHUB_TOKEN }}W
